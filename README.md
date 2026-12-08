@@ -152,4 +152,6 @@ MIT, except the files listed in `NOTICE`.
 
 ## Author
 
-[Aashish Gupta](https://linkedin.com/in/aashish03) · Software Engineer @ [Leena AI](https://leena.ai) · [aashishgupta.tech](https://www.aashishgupta.tech)
+[Aashish Gupta](https://linkedin.com/in/aashish03) · SDE II at [Leena AI](https://leena.ai) · [aashishgupta.tech](https://www.aashishgupta.tech)
+
+**Project page:** [aashishgupta.tech/projects/crewmate](https://www.aashishgupta.tech/projects/crewmate/)
